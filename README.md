@@ -11,6 +11,8 @@ Output is given as both a matrix and copiable LaTeX code.
 
 Upon opening the project, instructions on use will be shown in the top right.
 
+This application was made as a University project, and the file `Project_Requirements.md` contains all of the requirements of that project which do not impact the user.
+
 # Installation Instructions
 
 Recommended Option:
