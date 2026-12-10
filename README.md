@@ -9,6 +9,8 @@ Calculates an REF or the RREF of the matrix automatically.
 
 Output is given as both a matrix and copiable LaTeX code.
 
+Upon opening the project, instructions on use will be shown in the top right.
+
 # Installation Instructions
 
 Recommended Option:
