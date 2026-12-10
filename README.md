@@ -1,2 +1,24 @@
 # Row-Operation-Calculator
 A Python application that can perform elementary row operations on matrices and calculate their RREF.
+
+Manual:
+Add rows, multiply rows by scalars, swap rows, and sort the matrix.
+
+REF and RREF:
+Calculates an REF or the RREF of the matrix automatically.
+
+Output is given as both a matrix and copiable LaTeX code.
+
+# Installation Instructions
+
+Recommended Option:
+
+1. Install the latest version of Python.
+2. Run `pip install PySide6` in your Python environment to install the necessary dependencies.
+3. Download and run `RREF_Calculator.py` from your Python environment.
+
+Not Recommended:
+
+Alternatively, if you trust me, download and run `RREF_Calculator.exe`.
+The file was created from the project files using PyInstaller and contains nothing else.
+However, it is still bad practice to download and run .exe files from untrusted sources, so only do this if you trust me.
