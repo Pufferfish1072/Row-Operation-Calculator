@@ -19,6 +19,6 @@ Recommended Option:
 
 Not Recommended:
 
-Alternatively, if you trust me, download and run `RREF_Calculator.exe`.
+Alternatively, download and run `RREF_Calculator.exe`.
 The file was created from the project files using PyInstaller and contains nothing else.
 However, it is still bad practice to download and run .exe files from untrusted sources, so only do this if you trust me.
