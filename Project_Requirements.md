@@ -16,8 +16,8 @@ Some methods, especially the method to display output as a matrix, have a high t
 
 The program, despite handling fraction outputs, does not handle fractions in the input box, and that functionality could be added.
 
-The program could be expanded to be able to compute row operations with matrices containing variables instead of just real numbers.
+The program could also be expanded to be able to compute row operations with matrices containing variables instead of just real numbers, though that would require rewriting the input handling method.
 
 # Wins:
 
-
+One of the biggest wins for me was completing the input and output handling, and first being able to see my program actually function.  In addition to this, dealing with one particular bug where Python wouldn't register a variable as a String despite it being set to the output of a String-returning method was a big win due to the amount of time it took to resolve.
