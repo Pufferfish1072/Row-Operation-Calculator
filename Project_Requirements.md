@@ -10,7 +10,13 @@ I also used the Fraction package to handle non-Integer values in matrices.  I ha
 
 # Opportunities:
 
+There are several parts of the program that could be improved:
 
+Some methods, especially the method to display output as a matrix, have a high time complexity that could likely be reduced to make the program more efficient with very large matrices.
+
+The program, despite handling fraction outputs, does not handle fractions in the input box, and that functionality could be added.
+
+The program could be expanded to be able to compute row operations with matrices containing variables instead of just real numbers.
 
 # Wins:
 
