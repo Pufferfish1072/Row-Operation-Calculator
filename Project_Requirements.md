@@ -21,3 +21,7 @@ The program could also be expanded to be able to compute row operations with mat
 # Wins:
 
 One of the biggest wins for me was completing the input and output handling, and first being able to see my program actually function.  In addition to this, dealing with one particular bug where Python wouldn't register a variable as a String despite it being set to the output of a String-returning method was a big win due to the amount of time it took to resolve.
+
+Another significant win was completing the application as a whole, as the last thing that I did was fix a large issue with the REF and RREF functions where they would output incorrect matrices.
+
+I also consider the GUI design to be a win, as it is intuitive and user-friendly.
