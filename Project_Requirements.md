@@ -24,4 +24,4 @@ One of the biggest wins for me was completing the input and output handling, and
 
 Another significant win was completing the application as a whole, as the last thing that I did was fix a large issue with the REF and RREF functions where they would output incorrect matrices.
 
-I also consider the GUI design to be a win, as it is intuitive and user-friendly.
+I also consider the GUI design to be a win, as it is intuitive and user-friendly, and it is the part of the project which took the most effort to create.
